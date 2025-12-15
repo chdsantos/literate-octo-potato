@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HF Infocell | Suporte Técnico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+    }
+    header {
+      background: #0d6efd;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.1em;
+      margin-top: 10px;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .servicos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #0d6efd;
+    }
+    .cta {
+      background: #0d6efd;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 15px 30px;
+      background: #fff;
+      color: #0d6efd;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #aaa;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>HF Infocell</h1>
+  <p>Suporte Técnico Remoto e Manutenção de Computadores</p>
+</header>
+
+<section>
+  <h2>💻 Meus Serviços</h2>
+  <div class="servicos">
+    <div class="card">
+      <h3>Formatação de Windows</h3>
+      <p>Instalação limpa, rápida e segura para deixar seu computador como novo.</p>
+    </div>
+    <div class="card">
+      <h3>PC Lento</h3>
+      <p>Otimização completa para melhorar o desempenho do sistema.</p>
+    </div>
+    <div class="card">
+      <h3>Limpeza de Vírus</h3>
+      <p>Remoção de vírus, malwares e ameaças que prejudicam seu computador.</p>
+    </div>
+    <div class="card">
+      <h3>Instalação de Programas</h3>
+      <p>Instalo programas essenciais e faço as configurações necessárias.</p>
+    </div>
+    <div class="card">
+      <h3>Upgrade para SSD</h3>
+      <p>Orientação e serviço para deixar seu PC até 10x mais rápido.</p>
+    </div>
+    <div class="card">
+      <h3>Suporte Técnico Remoto</h3>
+      <p>Atendimento online rápido, sem você sair de casa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>📲 Precisa de ajuda agora?</h2>
+  <p>Entre em contato e resolva seu problema hoje mesmo.</p>
+  <a href="https://wa.me/5500000000000" target="_blank">Chamar no WhatsApp</a>
+</section>
+
+<footer>
+  <p>HF Infocell © 2025 - Suporte Técnico</p>
+</footer>
+
+</body>
+</html>
